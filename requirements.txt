@@ -1,0 +1,10 @@
+streamlit
+transformers>=4.45.0
+peft>=0.13.0
+torch
+Pillow==10.4.0
+qwen-vl-utils
+accelerate
+bitsandbytes
+sentencepiece
+einops
